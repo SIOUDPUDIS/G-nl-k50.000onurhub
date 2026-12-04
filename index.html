@@ -4,11 +4,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Günlük 50 Bin Lira</title>
+<title>GÜNLÜK 50 BİN LİRA</title>
 
 <style>
-body {
+* {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
     background: black;
     font-family: Arial, sans-serif;
 }
@@ -17,6 +22,7 @@ body {
     position: relative;
     width: 100%;
     height: 100dvh;
+    overflow: hidden;
 }
 
 img {
@@ -27,13 +33,38 @@ img {
 
 h1 {
     position: absolute;
-    bottom: 10%;
+    bottom: 15%;
     width: 100%;
+    padding: 15px;
     text-align: center;
-    color: gold;
-    font-size: clamp(30px, 8vw, 80px);
+    font-size: clamp(35px, 9vw, 90px);
     font-weight: 900;
-    text-shadow: 3px 3px 10px black;
+    color: gold;
+    animation: neon 1.8s infinite alternate;
+}
+
+@keyframes neon {
+    0% {
+        color: gold;
+        opacity: 1;
+        text-shadow: 0 0 15px gold,
+                     0 0 30px orange,
+                     3px 3px 5px black;
+    }
+
+    100% {
+        color: #ff3030;
+        opacity: 0.65;
+        text-shadow: 0 0 20px red,
+                     0 0 40px red,
+                     3px 3px 5px black;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    h1 {
+        animation: none;
+    }
 }
 </style>
 </head>
@@ -41,56 +72,12 @@ h1 {
 <body>
 
 <div class="banner">
-    <img src="1000208369.jpg" alt="Fotoğraf">
-    <h1>GÜNLÜK 50 BİN LİRA</h1>
-</div>
 
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Günlük 50 Bin Lira</title>
+    <img src="motion_photo_5607872893511651841.jpg"
+         alt="Fotoğraf">
 
-<style>
-body {
-    margin: 0;
-    background: black;
-    font-family: Arial, sans-serif;
-}
+    <h1>GÜNLÜK<br>50.000 TL</h1>
 
-.banner {
-    position: relative;
-    width: 100%;
-    height: 100dvh;
-}
-
-img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
-
-h1 {
-    position: absolute;
-    bottom: 10%;
-    width: 100%;
-    text-align: center;
-    color: gold;
-    font-size: clamp(30px, 8vw, 80px);
-    font-weight: 900;
-    text-shadow: 3px 3px 10px black;
-}
-</style>
-</head>
-
-<body>
-
-<div class="banner">
-    <img src="1000208369.jpg" alt="Fotoğraf">
-    <h1>GÜNLÜK 50 BİN LİRA</h1>
 </div>
 
 </body>
